@@ -1,0 +1,45 @@
+   
+        body {
+            background-color: #ffffff; /* Голубой фон */
+            font-family: Arial, sans-serif;
+            color: #000000;
+            margin: 0;
+            padding: 0;
+        }
+        .login-container {
+            margin: 100px auto;
+            width: 300px;
+            padding: 30px;
+            background: #000000;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(255, 255, 255, 0.12);
+        }
+        .login-container h2 {
+            margin-bottom: 20px;
+        }
+        .login-container input {
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 8px;
+            border: 1px solid #000000;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .login-container button {
+            width: 100%;
+            padding: 10px;
+            background-color: #ffffff;
+            color: #000000;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .login-container button:hover {
+            background-color: #000000;
+        }
+        .message {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    
